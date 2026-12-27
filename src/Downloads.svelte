@@ -38,6 +38,8 @@
     {/each}
   </div>
 
+  <p class="small dim"><a href="#code-signing">Code signing policy</a> · <a href="./privacy.html">Privacy policy</a></p>
+
   <div class="card warn">
     <h3>Nothing is signed yet, so your system will warn you</h3>
     <ul>

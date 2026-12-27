@@ -139,6 +139,27 @@
 
   <Downloads {release} {os} />
 
+  <section id="code-signing" class="wrap">
+    <h2>Code signing policy</h2>
+    <p class="lead">
+      Release files are <strong>not signed yet</strong>. We are applying to
+      <a href="https://signpath.org">SignPath Foundation</a>, which offers free code signing to open-source projects
+      through <a href="https://about.signpath.io">SignPath.io</a>.
+    </p>
+    <div class="grid two">
+      <article class="card">
+        <h3>Team roles</h3>
+        <p>Committers and reviewers: <a href="{REPO}/graphs/contributors">repository contributors</a>.</p>
+        <p>Approvers: the maintainers who administer the <a href="https://github.com/Nocturnailed-Community">Nocturnailed Community</a> organization. Every signing request will need their approval.</p>
+      </article>
+      <article class="card">
+        <h3>Builds and privacy</h3>
+        <p>Release files are built from the <a href={REPO}>public source code</a> by GitHub Actions.</p>
+        <p>What the software sends, and when, is in the <a href="./privacy.html">privacy policy</a>.</p>
+      </article>
+    </div>
+  </section>
+
   <section id="faq" class="wrap">
     <p class="eyebrow">FAQ</p>
     <h2>Questions</h2>
@@ -149,6 +170,6 @@
 </main>
 
 <footer class="wrap">
-  <p><a href={REPO}>Source code</a> · <a href="{REPO}/blob/main/docs/guide.md">Guide</a> · <a href="{REPO}/issues">Report a problem</a> · <a href="{REPO}/blob/main/LICENSE">Apache-2.0</a></p>
+  <p><a href={REPO}>Source code</a> · <a href="{REPO}/blob/main/docs/guide.md">Guide</a> · <a href="{REPO}/issues">Report a problem</a> · <a href="{REPO}/blob/main/LICENSE">Apache-2.0</a> · <a href="#code-signing">Code signing policy</a> · <a href="./privacy.html">Privacy policy</a></p>
   <p class="dim small">This page uses no cookies and no analytics. It asks GitHub's API for the latest release.</p>
 </footer>

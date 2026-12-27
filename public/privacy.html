@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy: Moonronda</title>
+  <link rel="icon" href="./logo.svg" type="image/svg+xml" />
+  <style>
+    body{margin:0 auto;max-width:760px;padding:32px 20px 64px;background:#0c0d14;color:#eceef6;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:#4fe3d1}h1{line-height:1.2}h2{margin-top:32px;font-size:20px}li{margin-top:8px}
+  </style>
+</head>
+<body>
+  <p><a href="./">← Moonronda</a></p>
+  <h1>Privacy policy</h1>
+  <p>Last updated 27 December 2026. It covers the Moonronda software and this website.</p>
+
+  <h2>The short version</h2>
+  <p>Moonronda has no accounts and no telemetry. The project does not collect your findings, inventory or logs. They stay on your device, or on a Hub that you run. Some features contact other services, listed below.</p>
+
+  <h2>When the software connects to the network</h2>
+  <ul>
+    <li><b>Project vulnerabilities</b> (<code>ronda deps</code> or the Vulnerabilities page): dependency names and versions go to <a href="https://osv.dev">OSV.dev</a>, after you agree.</li>
+    <li><b>Hub vulnerability check:</b> on by default. Linux package names and versions from your devices go to OSV.dev. The Hub also downloads public feeds from CISA, Microsoft and SOFA; nothing about your Windows or macOS devices is sent with those downloads. Turn it all off with <code>ronda-hub serve --no-vuln</code>.</li>
+    <li><b>Hub agent:</b> only after you join a device to a Hub. It sends that device's report to your Hub.</li>
+    <li><b>DNS blocklist:</b> downloads a public list from GitLab when you run <code>ronda dns block</code>.</li>
+    <li><b>Web scan and server checks:</b> connect to the addresses you enter.</li>
+    <li><b>Notifications:</b> only if you set them up. Finding titles and the computer name go to the Telegram, Discord or email service you choose.</li>
+    <li><b>AI assistant:</b> only if you use it. The data shown to you before sending goes to the provider you pick (the default is ai.nocturnailed.com).</li>
+    <li><b>AI agents (MCP):</b> only if you connect one. What the agent reads goes to that agent's model provider and is not redacted.</li>
+    <li><b>Optional external tools</b> that you enable, such as OSV-Scanner, follow their own network behaviour.</li>
+  </ul>
+  <p>Each service handles what it receives under its own privacy policy. To stop sending data, do not use or turn off the feature.</p>
+
+  <h2>Secrets</h2>
+  <p>The AI provider key is kept in your system's credential store. Notification tokens and passwords are kept in <code>alerts.json</code> on your device; do not share that file.</p>
+
+  <h2>This website</h2>
+  <p>It sets no cookies and has no analytics. It is hosted on GitHub Pages and asks GitHub's API for the latest release, so GitHub receives your IP address and browser details under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+  <h2>Questions</h2>
+  <p>Open an issue on <a href="https://github.com/Nocturnailed-Community/Moonronda/issues">GitHub</a>. Issues are public, so leave out private data.</p>
+</body>
+</html>
