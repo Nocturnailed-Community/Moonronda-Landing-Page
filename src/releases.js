@@ -24,7 +24,7 @@ export const PLATFORMS = [
 ]
 
 // Used until GitHub answers, and if it does not (offline, rate limit). Update on each release.
-const VERSION = '0.3.0'
+const VERSION = '0.4.0'
 const base = `${REPO}/releases/download/v${VERSION}/`
 export const FALLBACK = {
   version: VERSION,
